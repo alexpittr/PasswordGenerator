@@ -1,2 +1,1 @@
-# PasswordGenerator
-
+This is a programm writen in python that uses the "customtkinter" and "random" libraries. It's purpose is to generate random passwords according to the user's needs. Also it is able to encrypt the generated password using the caesar cipher 
